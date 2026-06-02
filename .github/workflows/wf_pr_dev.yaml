@@ -7,10 +7,23 @@ jobs:
   pr_dev_job:
     runs-on: ubuntu-latest
     steps:
-      - name: Clone Repository
-        uses: actions/checkout@v6
+      - name: Clone Repository # Name key optional but recommended for
+                               # readability and undestanding of code 
+
+        uses: actions/checkout@v6 # Uses key is used when 
+                                  # builtin/readymade action is being
+                                  #used
+                                  # If a is capital then it means we are 
+                                  # talking about automation platfrom
+                                  # When a is small then readymade action 
+                                  # is being talked about
+
       - name: Install Project Dependencies
-        run: npm ci
+        run: npm ci               # Run key is used when a command is 
+                                  # passed for that running system  
+                                  # example ubuntuadded at top it is an 
+                                  #shell comand
+
       - name: Lint HTML Filesx
         run: npx htmlhint **/*.html
       - name: Lint CSS Files
